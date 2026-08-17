@@ -1,0 +1,8 @@
+{
+  "name": "AI 艺术风格分析与提示词生成器",
+  "description": "上传图片分析其 IP、画风及绘画技巧，并根据描述生成精细的 AI 绘图提示词。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
